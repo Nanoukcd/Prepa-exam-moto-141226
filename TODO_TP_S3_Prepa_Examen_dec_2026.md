@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui       | Statut        | Remarque                                                             |
-| --- | -------------------------------------------------------------------------- | --------- | ------------- | -------------------------------------------------------------------- |
-| [ ] | Dépôt Git créé et partagé avec l'enseignant                                | Dinà      | Fait à moitié | L'enseignant n'est pas encore inclus parmis les collaborateurs       |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Dinà      | Fait          | `vendor/` fourni; route `/` vers TourneeController::jour             |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Sylvana   | Fait          | `app/Controllers`, `app/Models`, `app/views`, `app/config` présents  |
-| [x] | Connexion à la base configurée et testée                                   | Sylvana   | Fait          | config.php: MySQL port 8889(MAMP); `Flight::db()` ouvre la connexion |
-| [x] | Répartition des tâches entre les deux membres du binôme                    | Nous deux | Fait          |                                                                      |
-| [x] | Lecture complète du sujet et liste des questions au besoin                 | Sylvana   | Fait          |                                                                      |
+| ✔   | Tâche                                                                      | Qui       | Statut | Remarque                                                             |
+| --- | -------------------------------------------------------------------------- | --------- | ------ | -------------------------------------------------------------------- |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant                                | Dinà      |        | L'enseignant n'est pas encore inclus parmis les collaborateurs       |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Dinà      | Fait   | `vendor/` fourni; route `/` vers TourneeController::jour             |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Sylvana   | Fait   | `app/Controllers`, `app/Models`, `app/views`, `app/config` présents  |
+| [x] | Connexion à la base configurée et testée                                   | Sylvana   | Fait   | config.php: MySQL port 8889(MAMP); `Flight::db()` ouvre la connexion |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | Nous deux | Fait   |                                                                      |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | Sylvana   | Fait   |                                                                      |
 
 ## 1. Conception de la base de données
 
@@ -80,13 +80,13 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 3. Saisie des tournées
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| ✔   | Tâche                                                                                               | Qui     | Statut | Remarque |
+| --- | --------------------------------------------------------------------------------------------------- | ------- | ------ | -------- |
+| [x] | Formulaire de saisie : date et heure de début                                                       | Dinà    | Fait   |          |
+| [x] | Formulaire de saisie : date et heure de fin                                                         | Sylvana | Fait   |          |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés)                         | Dinà    | Fait   |          |
+| [x] | Formulaire de saisie : montant du carburant                                                         | Sylvana | Fait   |          |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Dinà    | Fait   |          |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
