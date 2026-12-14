@@ -13,17 +13,17 @@
 
 ## Identification du groupe
 
-| Champ                             | Valeur                               |
-| --------------------------------- | ------------------------------------ |
-| Étudiant 1 : nom, prénom          | RANOASY Safidimanjaka Dinà           |
-| Étudiant 1 : numéro étudiant      | ETU004898                            |
-| Étudiant 1 : user Git             | Nanoukcd                             |
-| Étudiant 2 : nom, prénom          | ANDRIANANDRASANA Mihajatiana Sylvana |
-| Étudiant 2 : numéro étudiant      | ETU004898                            |
-| Étudiant 2 : user Git             | Sylvana 346                          |
-| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                |
-| Lien du dépôt Git                 |                                      |
-| Date de dernière mise à jour      |                                      |
+| Champ                             | Valeur                                             |
+| --------------------------------- | -------------------------------------------------- |
+| Étudiant 1 : nom, prénom          | RANOASY Safidimanjaka Dinà                         |
+| Étudiant 1 : numéro étudiant      | ETU004898                                          |
+| Étudiant 1 : user Git             | Nanoukcd                                           |
+| Étudiant 2 : nom, prénom          | ANDRIANANDRASANA Mihajatiana Sylvana               |
+| Étudiant 2 : numéro étudiant      | ETU004898                                          |
+| Étudiant 2 : user Git             | Sylvana346                                         |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                              |
+| Lien du dépôt Git                 | https://github.com/Nanoukcd/Prepa-exam-moto-141226 |
+| Date de dernière mise à jour      | 14-12-2026                                         |
 
 ## Avancement global
 
@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| ✔   | Tâche                                                                      | Qui       | Statut        | Remarque                                                             |
+| --- | -------------------------------------------------------------------------- | --------- | ------------- | -------------------------------------------------------------------- |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant                                | Dinà      | Fait à moitié | L'enseignant n'est pas encore inclus parmis les collaborateurs       |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Dinà      | Fait          | `vendor/` fourni; route `/` vers TourneeController::jour             |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Sylvana   | Fait          | `app/Controllers`, `app/Models`, `app/views`, `app/config` présents  |
+| [x] | Connexion à la base configurée et testée                                   | Sylvana   | Fait          | config.php: MySQL port 8889(MAMP); `Flight::db()` ouvre la connexion |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | Nous deux | Fait          |                                                                      |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | Sylvana   | Fait          |                                                                      |
 
 ## 1. Conception de la base de données
 
