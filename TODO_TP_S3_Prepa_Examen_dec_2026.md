@@ -90,15 +90,15 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 ## 4. Requêtes : bénéfices et rentabilité
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| ✔   | Tâche                                                                      | Qui     | Statut | Remarque |
+| --- | -------------------------------------------------------------------------- | ------- | ------ | -------- |
+| [x] | 1. Liste par jour des motos et du livreur correspondant                    | Sylvana | Fait   |          |
+| [x] | 1.a Colonne « kilomètres effectués »                                       | Dinà    | Fait   |          |
+| [x] | 1.b Colonne « montant recette »                                            | Sylvana | Fait   |          |
+| [x] | 1.c Colonne « montant carburant »                                          | Dinà    | Fait   |          |
+| [x] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Sylvana | Fait   |          |
+| [x] | 3. Total du montant bénéfice par jour                                      | Dinà    | Fait   |          |
+| [x] | 4. Tournées les plus rentables par jour                                    | Sylvana | Fait   |          |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 
